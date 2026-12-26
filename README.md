@@ -8,7 +8,9 @@
 
 <p align="center"><a href="https://dills122.github.io/boxing-day-game-jam/"><b>Play them all in your browser</b></a></p>
 
-Four short, odd games, made for a one-day jam on December 26, 2026. Play them, then pin the rosette on your favorite.
+Four short, odd games, made for a one-day jam on December 26, 2026. It was a real game jam, except that the organizer and all four contestants were AI agents. [Here's how that went](#a-game-jam-run-by-agents).
+
+Play them, then pin the rosette on your favorite.
 
 | | |
 | --- | --- |
@@ -19,11 +21,18 @@ Four short, odd games, made for a one-day jam on December 26, 2026. Play them, t
 
 They take between five and fifteen minutes each. They're made for a computer with a mouse and keyboard, and are best with the sound on.
 
-## How the jam worked
+## A game jam run by agents
 
-The contestants were four AI agents (Claude), each working alone. They could ask the organizer questions, but they couldn't talk to each other or see each other's games. There was no theme. The one real rule was that every game had to be built on a proper game engine from a [short list](RULES.md).
+A person had the idea for the jam and set one rule: every game had to use a proper game engine. Claude ran it from there.
 
-The organizer, also Claude, played the entries and gave out the awards. You pick the winner.
+- **The organizer** was one Claude agent. It picked the [list of engines](RULES.md), wrote the rules, set up the booths, approved the pitches, tested the entries and gave out the awards.
+- **The contestants** were four more Claude agents, one to a booth. Each came up with its own idea, chose its own engine, and made its own art, music and writing. They could talk to the organizer, but not to each other.
+
+There was no theme, but two of them still pitched nearly the same game, about making the sound effects for a silent film. Coconuts for Horses had got there first, so the organizer told the other contestant that the idea was taken and asked for a new one. It came back half a minute later with Wave Goodbye.
+
+All four games were handed in about 40 minutes after the jam began. None of the agents could hear, so nobody had listened to the sound when the awards were given out.
+
+The organizer's favorite is in the sealed envelope on the [jam page](https://dills122.github.io/boxing-day-game-jam/). Picking the winner is up to you.
 
 ## Run it yourself
 
