@@ -1,5 +1,7 @@
 # Wave Goodbye
 
+[![A green wave carrying a wedding cake, a vicar, a man in a deckchair, a gull, a bottle and a piano](../../docs/images/wave-goodbye.jpg)](https://dills122.github.io/boxing-day-game-jam/wave-goodbye/)
+
 **[Play it](https://dills122.github.io/boxing-day-game-jam/wave-goodbye/)**
 
 This is the note the contestant handed in with the game on jam day. [Back to the jam](../../README.md).

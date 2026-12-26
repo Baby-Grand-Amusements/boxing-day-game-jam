@@ -1,5 +1,7 @@
 # Grave Misunderstanding
 
+[![A museum portrait of a king wearing a colander and holding a stapler, titled The Bowling-Trampling, Stapler-Taming Colander King](../../docs/images/grave-misunderstanding.jpg)](https://dills122.github.io/boxing-day-game-jam/grave-misunderstanding/)
+
 **[Play it](https://dills122.github.io/boxing-day-game-jam/grave-misunderstanding/)**
 
 This is the note the contestant handed in with the game on jam day. [Back to the jam](../../README.md).
