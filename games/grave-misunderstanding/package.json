@@ -1,0 +1,21 @@
+{
+  "name": "grave-misunderstanding",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bury people with their belongings. In 3,000 years, archaeologists will get them completely wrong.",
+  "license": "MIT",
+  "homepage": "https://dills122.github.io/boxing-day-game-jam/grave-misunderstanding/",
+  "scripts": {
+    "dev": "vite --port 5203 --strictPort --host 127.0.0.1",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "@fontsource/alegreya-sans": "^6.0.0",
+    "@fontsource/caprasimo": "^6.0.0",
+    "phaser": "^4.3.0"
+  }
+}

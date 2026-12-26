@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Boxing Day Game Jam</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Four short, odd browser games on one shelf. Play them all, then pin the rosette on your favorite.">
+<meta property="og:title" content="The Boxing Day Game Jam">
+<meta property="og:description" content="Four short, odd browser games on one shelf. Play them all, then pin the rosette on your favorite.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dills122.github.io/boxing-day-game-jam/">
+<meta property="og:image" content="https://dills122.github.io/boxing-day-game-jam/pictures/share/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='5' y='9' width='22' height='21' rx='5' fill='%23cf1c4c'/%3E%3Crect x='5' y='16' width='22' height='8' fill='%23fffdf6'/%3E%3Cpath d='M7 2h18l3 8H4z' fill='%233b0f2e'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Caprasimo;src:url(pictures/fonts/caprasimo-latin-400-normal.woff2)}
+@font-face{font-family:"Alegreya Sans";src:url(pictures/fonts/alegreya-sans-latin-400-normal.woff2)}
+@font-face{font-family:"Alegreya Sans";font-weight:700;src:url(pictures/fonts/alegreya-sans-latin-700-normal.woff2)}
+:root{color-scheme:light;--ground:#ffcb3d;--plum:#3b0f2e;--berry:#cf1c4c;--paper:#fffdf6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ground);color:var(--plum);font:19px/1.4 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.play,.name{font-family:Caprasimo,Georgia,serif;font-weight:400;line-height:1.05}
+h1{font-size:clamp(38px,5.6vw,68px);margin:0 0 10px}
+h2{font-size:clamp(30px,3.6vw,44px);margin:0 0 10px}
+p{margin:0}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(4vw,16px)}
+header{padding-block:clamp(26px,4vw,48px) 26px;text-align:center}
+header p{max-width:34em;margin:auto;font-size:21px;text-wrap:balance}
+main{overflow-x:clip}
+
+/* the shelf */
+.shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(16px,2.4vw,34px)}
+article{display:grid;grid-template-rows:subgrid;grid-row:span 3}
+.jar{position:relative;display:block;color:inherit;text-decoration:none;padding-top:46px;transition:transform .18s}
+.jar:hover{transform:translateY(-8px) rotate(-1deg)}
+.jar:focus-visible{outline:4px solid var(--plum);outline-offset:6px;border-radius:30px}
+.cloth{position:absolute;z-index:2;top:0;left:3%;right:3%;height:74px}
+.cloth svg{display:block;width:100%;height:100%}
+.glass{position:relative;aspect-ratio:1/1.16;border-radius:34px 34px 30px 30px;background:var(--jam);border:7px solid #fff;overflow:hidden}
+.glass img{position:absolute;left:0;top:6%;width:100%;height:68%;object-fit:cover;object-position:var(--at)}
+.glass::after{content:"";position:absolute;left:7%;top:20%;width:6%;height:46%;border-radius:20px;background:#ffffff70}
+.label{position:absolute;z-index:3;left:-3px;right:-3px;bottom:7%;background:var(--paper);border-block:5px solid var(--jam);padding:9px 8px 10px;text-align:center}
+.name{font-size:clamp(19px,1.95vw,25px);display:block}
+.label small{font-size:15px}
+.plank{height:20px;background:var(--berry);margin-inline:-60vw;box-shadow:0 8px 0 #8f1035}
+.about{padding:30px 0 10px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.ribbon{background:var(--berry);color:#fff;font-weight:700;padding:5px 24px 5px 12px;clip-path:polygon(0 0,100% 0,calc(100% - 11px) 50%,100% 100%,0 100%)}
+.why{font-size:17px}
+.play{display:inline-flex;align-items:center;min-height:48px;padding:4px 22px;border-radius:12px;background:var(--plum);color:#fff;text-decoration:none;font-size:20px;margin-top:auto}
+.play:hover{background:#5d1b49}
+.rosette{position:absolute;z-index:5;right:-14px;top:44px;width:44%;display:none;transform:rotate(9deg)}
+.won .rosette{display:block;animation:pin .35s cubic-bezier(.2,1.6,.5,1)}
+@keyframes pin{from{transform:scale(1.9) rotate(-14deg);opacity:0}}
+
+/* crown a winner */
+.vote{background:var(--berry);color:#fff;margin-top:44px;padding-block:clamp(34px,4.6vw,62px)}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.picks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+button{font:inherit;color:inherit;cursor:pointer;border:0}
+.picks button{min-height:60px;padding:10px 16px;border-radius:14px;background:#fff;color:var(--plum);font:400 20px/1.1 Caprasimo,Georgia,serif;text-align:left}
+.picks button:hover{background:#ffe9a8}
+.picks button[aria-pressed=true]{background:var(--ground);box-shadow:0 0 0 4px var(--plum)}
+button:focus-visible,.play:focus-visible{outline:4px solid var(--plum);outline-offset:3px}
+#said{margin-top:16px;min-height:1.4em;font-weight:700}
+.envelope{position:relative;display:block;width:100%;min-height:236px;background:var(--paper);color:var(--plum);border-radius:8px;padding:26px 28px;text-align:left;box-shadow:0 9px 0 #8f1035;outline:0}
+.envelope svg{position:absolute;inset:0;width:100%;height:100%}
+.envelope .out{position:absolute;left:12px;right:12px;bottom:20px;text-align:center;text-wrap:balance;font:400 20px/1.15 Caprasimo,Georgia,serif}
+.envelope h3{font-size:28px;margin:0 0 10px}
+.envelope p+p{margin-top:12px}
+footer{background:var(--plum);color:#fff;padding-block:26px;font-size:17px}
+footer a{color:var(--ground)}
+@media(max-width:900px){
+  .shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px}
+  .name{font-size:clamp(17px,3.6vw,26px)}
+  article:nth-child(n+3) .jar{margin-top:34px}
+  .two{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:430px){.picks{grid-template-columns:1fr}.shelf{gap:0 16px}.label small{font-size:14px}.play{padding-inline:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>The Boxing Day Game Jam</h1>
+  <p>Four contestants, a game each, and nobody allowed to peek at the next booth. Pick a jar and open it.</p>
+</header>
+
+<main>
+  <div class="wrap"><div class="shelf" id="shelf"></div></div>
+
+  <section class="vote"><div class="wrap two">
+    <div>
+      <h2>You pick the winner</h2>
+      <p>Play them first. Then pin the rosette on your favorite. It’s saved in your browser, and you can change your mind.</p>
+      <div class="picks" id="picks"></div>
+      <p id="said" role="status"></p>
+    </div>
+    <div id="sealed">
+      <button class="envelope" id="open">
+        <svg viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 L200 138 L400 0Z" fill="#f1e6cd"/><path d="M0 0 L200 138 L400 0" fill="none" stroke="#3b0f2e" stroke-width="2" opacity=".35"/><ellipse cx="200" cy="128" rx="29" ry="27" fill="#cf1c4c"/><ellipse cx="200" cy="128" rx="19" ry="17" fill="none" stroke="#8f1035" stroke-width="3"/></svg>
+        <span class="out">The judge’s own pick. Vote before you open it.</span>
+      </button>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="wrap">Each game opens in its own tab. All four were made on December 26, 2026 by AI contestants who weren’t allowed to talk to each other. The judge was an AI too, and can’t hear, so the sound is yours to judge. <a href="https://github.com/dills122/boxing-day-game-jam/blob/main/RULES.md">Read the rules</a> or <a href="https://github.com/dills122/boxing-day-game-jam">see the code</a>.</div></footer>
+
+<script>
+{
+const games=[
+ {id:'coconuts-for-horses',n:'Coconuts for Horses',jam:'#5b2a24',img:'coconuts.jpg',at:'50% 20%',alt:'A paper-puppet villain on a cinema screen, watched by a full house',who:'Booth 1, Phaser',
+  what:'You’re the 1931 sound department. Play the noises for silent films with a table of junk, then watch what you did with a cinema full of people.',
+  prize:'Most surprising',why:'Try the rubber duck on everything, then read the reviews. Play all four reels.',how:'Keys 1 to 6, or click. About 10 minutes.'},
+ {id:'wave-goodbye',n:'Wave Goodbye',jam:'#14808a',img:'wave.jpg',at:'50% 78%',alt:'A green wave carrying a wedding cake, a vicar, a deckchair, a gull, a bottle and a piano',who:'Booth 2, Babylon.js',
+  what:'You’re a wave with one crossing to make. Pick up whoever’s lost at sea, then choose where, and how hard, to put them down.',
+  prize:'Freshest idea to play',why:'Tall to lift them, low to rest, and don’t get lazy or they slide off. Don’t skip the very last scene.',how:'Mouse or A and D, hold to stand tall. About 6 minutes.'},
+ {id:'grave-misunderstanding',n:'Grave Misunder&shy;standing',plain:'Grave Misunderstanding',jam:'#a3223d',img:'grave.jpg',at:'50% 22%',alt:'A museum portrait of a stern king wearing a colander and holding a stapler',who:'Booth 3, Phaser',
+  what:'You’re an undertaker. Bury people with their belongings, and archaeologists will get them completely wrong in 3,000 years.',
+  prize:'Funniest',why:'The same object means something else wherever you put it, so move things about and dig again.',how:'Drag with the mouse. Six clients, then yourself.'},
+ {id:'acting-moon',n:'Acting Moon',jam:'#22306b',img:'moon.jpg',at:'50% 50%',alt:'A tiny planet with houses round its edge, and a small smiling moon',who:'Booth 4, Phaser',
+  what:'You’re the temp covering for the Moon. Drag yourself round a tiny planet, pull its tides about and light its nights.',
+  prize:'Most finished',why:'Even failing earns you a different funny letter, and the ending remembers how you did.',how:'Drag, or arrow keys. A run of short nights.'}
+];
+const plain=g=>g.plain||g.n, $=s=>document.querySelector(s);
+const scallops='a12.5 13 0 0 1 -25 0'.repeat(8);
+const cloth=c=>{const id='g'+c.slice(1);return `<svg viewBox="0 0 200 74" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="${id}" width="20" height="20" patternUnits="userSpaceOnUse"><path fill="#fffdf6" d="M0 0h20v20H0z"/><path fill="${c}" opacity=".5" d="M0 0h10v20H0z"/><path fill="${c}" opacity=".5" d="M0 0h20v10H0z"/></pattern></defs><path fill="url(#${id})" d="M22 6 Q24 0 34 0 H166 Q176 0 178 6 L200 58 ${scallops}Z"/><path d="M14 27 H186" stroke="#cf1c4c" stroke-width="6"/></svg>`};
+const petals=Array.from({length:16},(_,i)=>`<path d="M50 50 L41 8 Q50 0 59 8Z" fill="${i%2?'#fff':'#cf1c4c'}" stroke="#8f1035" transform="rotate(${i*22.5} 50 50)"/>`).join('');
+const rosette=`<svg class="rosette" viewBox="0 0 100 150" aria-hidden="true"><path d="M36 74 L22 144 L38 134 L48 146 L52 80Z M64 74 L78 144 L62 134 L52 146 L48 80Z" fill="#cf1c4c" stroke="#8f1035"/>${petals}<circle cx="50" cy="50" r="27" fill="#ffcb3d" stroke="#8f1035" stroke-width="2"/><text x="50" y="59" text-anchor="middle" font-family="Caprasimo,serif" font-size="25" fill="#3b0f2e">1st</text></svg>`;
+$('#shelf').innerHTML=games.map(g=>`<article id="${g.id}" style="--jam:${g.jam};--at:${g.at}">
+ <a class="jar" href="${g.id}/" target="_blank" aria-label="Play ${plain(g)}"><span class="cloth">${cloth(g.jam)}</span><div class="glass"><img src="pictures/${g.img}" alt="${g.alt}"></div><div class="label"><span class="name">${g.n}</span><small>${g.who}</small></div>${rosette}</a>
+ <div class="plank"></div>
+ <div class="about"><span class="ribbon">${g.prize}</span><p>${g.what}</p><p class="why"><b>Judge’s note:</b> ${g.why}</p><p class="why">${g.how}</p><a class="play" href="${g.id}/" target="_blank" aria-label="Play ${plain(g)}">Play</a></div></article>`).join('');
+$('#picks').innerHTML=games.map(g=>`<button data-id="${g.id}" aria-pressed="false">${plain(g)}</button>`).join('');
+const KEY='game-jam-winner';
+const crown=id=>{for(const g of games){const on=g.id===id;document.getElementById(g.id).classList.toggle('won',on);$(`[data-id=${g.id}]`).setAttribute('aria-pressed',on)}const w=games.find(g=>g.id===id);$('#said').textContent=w?`${plain(w)} wins the jam. The rosette is on its jar.`:''};
+$('#picks').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;crown(b.dataset.id);try{localStorage.setItem(KEY,b.dataset.id)}catch{}});
+$('#open').addEventListener('click',()=>{$('#sealed').innerHTML='<div class="envelope" tabindex="-1"><h3>Coconuts for Horses</h3><p>Grave Misunderstanding made me laugh more, and it was close. But this one gives you a toy, makes your mistakes the best part, and then the fourth reel changes what all those jokes were for.</p><p>One big doubt: it’s a game about sound, and I couldn’t hear it. If it sounds bad to you, overrule me.</p></div>';$('#sealed .envelope').focus()});
+try{crown(localStorage.getItem(KEY))}catch{}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "wave-goodbye",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "You're a wave. Pick up whoever's lost at sea, then choose where, and how hard, to put them down.",
+  "license": "MIT",
+  "homepage": "https://dills122.github.io/boxing-day-game-jam/wave-goodbye/",
+  "scripts": {
+    "dev": "vite --port 5202 --strictPort --host 127.0.0.1",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "@babylonjs/core": "^9.40.0",
+    "@fontsource/alegreya": "^6.0.0",
+    "@fontsource/young-serif": "^6.0.0"
+  }
+}

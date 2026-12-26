@@ -1,0 +1,23 @@
+{
+  "name": "coconuts-for-horses",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "You're the 1931 sound department. Play the noises for silent films with a table of junk, then watch what you did.",
+  "license": "MIT",
+  "homepage": "https://dills122.github.io/boxing-day-game-jam/coconuts-for-horses/",
+  "scripts": {
+    "dev": "vite --port 5201 --strictPort --host 127.0.0.1",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "@fontsource/caveat-brush": "^6.0.0",
+    "@fontsource/limelight": "^6.0.0",
+    "@fontsource/old-standard-tt": "^6.0.0",
+    "@fontsource/special-elite": "^6.0.0",
+    "phaser": "^4.3.0"
+  }
+}
