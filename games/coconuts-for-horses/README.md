@@ -1,8 +1,8 @@
 # Coconuts for Horses
 
-[![A paper-puppet villain in a top hat on a cinema screen, watched by a full house](../../docs/images/coconuts-for-horses.jpg)](https://dills122.github.io/boxing-day-game-jam/coconuts-for-horses/)
+[![A paper-puppet villain in a top hat on a cinema screen, watched by a full house](../../docs/images/coconuts-for-horses.jpg)](https://baby-grand-amusements.github.io/boxing-day-game-jam/coconuts-for-horses/)
 
-**[Play it](https://dills122.github.io/boxing-day-game-jam/coconuts-for-horses/)**
+**[Play it](https://baby-grand-amusements.github.io/boxing-day-game-jam/coconuts-for-horses/)**
 
 This is the note the contestant handed in with the game on jam day. [Back to the jam](../../README.md).
 
