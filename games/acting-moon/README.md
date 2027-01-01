@@ -1,8 +1,8 @@
 # Acting Moon
 
-[![A tiny planet with houses, boats and cows round its edge, and a small smiling moon](../../docs/images/acting-moon.jpg)](https://dills122.github.io/boxing-day-game-jam/acting-moon/)
+[![A tiny planet with houses, boats and cows round its edge, and a small smiling moon](../../docs/images/acting-moon.jpg)](https://baby-grand-amusements.github.io/boxing-day-game-jam/acting-moon/)
 
-**[Play it](https://dills122.github.io/boxing-day-game-jam/acting-moon/)**
+**[Play it](https://baby-grand-amusements.github.io/boxing-day-game-jam/acting-moon/)**
 
 This is the note the contestant handed in with the game on jam day. [Back to the jam](../../README.md).
 

@@ -5,7 +5,7 @@
   "type": "module",
   "description": "You're the 1931 sound department. Play the noises for silent films with a table of junk, then watch what you did.",
   "license": "MIT",
-  "homepage": "https://dills122.github.io/boxing-day-game-jam/coconuts-for-horses/",
+  "homepage": "https://baby-grand-amusements.github.io/boxing-day-game-jam/coconuts-for-horses/",
   "scripts": {
     "dev": "vite --port 5201 --strictPort --host 127.0.0.1",
     "build": "vite build"

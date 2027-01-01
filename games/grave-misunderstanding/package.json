@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Bury people with their belongings. In 3,000 years, archaeologists will get them completely wrong.",
   "license": "MIT",
-  "homepage": "https://dills122.github.io/boxing-day-game-jam/grave-misunderstanding/",
+  "homepage": "https://baby-grand-amusements.github.io/boxing-day-game-jam/grave-misunderstanding/",
   "scripts": {
     "dev": "vite --port 5203 --strictPort --host 127.0.0.1",
     "build": "vite build"

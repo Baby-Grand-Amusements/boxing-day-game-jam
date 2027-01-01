@@ -5,7 +5,7 @@
   "type": "module",
   "description": "The Moon is on leave and you're the temp. Pull the tides about and answer the post.",
   "license": "MIT",
-  "homepage": "https://dills122.github.io/boxing-day-game-jam/acting-moon/",
+  "homepage": "https://baby-grand-amusements.github.io/boxing-day-game-jam/acting-moon/",
   "scripts": {
     "dev": "vite --port 5204 --strictPort --host 127.0.0.1",
     "build": "vite build"
